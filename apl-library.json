@@ -1,20 +1,20 @@
 {
-  "name": "adamo",
-  "package": "adamo",
-  "version": "1.0.0",
-  "title": "مكتبة adamo — مكتبة adamo للغة APL للغة APL",
-  "description": "مكتبة adamo للغة APL. كلمات عربية للغة APL تلف حزمة adamo.",
-  "entry": "adamo_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "adamo"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "adamo"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-adamo"
+ "name": "adamo",
+ "package": "adamo",
+ "version": "1.0.0",
+ "title": "مكتبة adamo للغة APL",
+ "description": "مكتبة adamo للغة APL. كلمات عربية للغة APL تلف حزمة adamo.",
+ "entry": "adamo_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "adamo"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "adamo"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-adamo"
 }
